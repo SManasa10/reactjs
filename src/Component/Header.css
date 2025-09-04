@@ -1,0 +1,132 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  color: #333;
+}
+
+.homepage {
+  min-height: 100vh;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;  
+  padding: 14px 40px;
+  border-radius: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #2563eb; /* Blue */
+}
+
+
+.hero {
+  text-align: center;
+  margin-top: 80px;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.highlight {
+  color: #2563eb;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+.container {
+  background: #fff;             
+  padding: 30px;                 
+  border-radius: 12px;           
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  max-width: 600px;              
+  margin: 20px auto;           
+  text-align: center;            
+}
+
+
+.journey-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.journey-subtitle {
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 28px auto;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn {
+  padding: 10px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  font-weight: 500;
+}
+
+.btn.primary {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.btn.primary:hover {
+   border-color: #2563eb;
+  background-color: #2563eb;
+}
+
+.btn.secondary {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.btn.secondary:hover {
+  border-color: #2563eb;
+  background-color: #2563eb;
+}
