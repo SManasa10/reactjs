@@ -39,14 +39,14 @@ body {
 }
 
 .nav-links a {
-  text-decoration: none;
+  text-decoration:none;
   color: #444;
   font-weight: 500;
   transition: color 0.2s;
 }
 
 .nav-links a:hover {
-  color: #2563eb; /* Blue */
+  color: #2563eb; 
 }
 
 
@@ -57,7 +57,7 @@ body {
 }
 
 .hero h1 {
-  font-size: 32px;
+  font-size: 20px;
   font-weight: bold;
   margin-bottom: 12px;
 }

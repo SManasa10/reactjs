@@ -1,9 +1,8 @@
 import React from 'react'
-import '../Component/Header.css'
+import './Header.css'
 
-export default function Header() {
+ function Header() {
   return (
-    
     <div className="homepage">
       <header className="navbar">
         <div className="logo">
@@ -25,7 +24,7 @@ export default function Header() {
             Community <i class="fa-solid fa-user-group"></i>
             </a>
             <a href="#"><i className="fa-regular fa-bell"></i></a>
-            <a href="#"><i class="fa-solid fa-circle-user"></i></a>
+            <a href="#"><i class="fa-solid fa-circle-user">John Doe</i></a>
         </nav>
       </header>
       <section className="hero">
@@ -50,5 +49,6 @@ export default function Header() {
     </div>
   );
 }
+export default Header
 
   
